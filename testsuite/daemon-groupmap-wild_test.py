@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for issue #829.
 #
 # Without --secluded-args the client's safe_arg() backslash-escapes wildcard

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/secure-relpath-validation.test.
 #
 # Regression test for codex audit Finding 5: secure_relative_open()'s

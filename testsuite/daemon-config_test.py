@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: the &include config directive (params.c include_config /
 parse_directives) and a module whose path doesn't exist (clientserver.c
 path_failure).

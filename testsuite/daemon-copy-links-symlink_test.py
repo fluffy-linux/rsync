@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon must follow an IN-TREE symlink in its served module when the client
 # asks to dereference it (-L copy-links / -k copy-dirlinks) -- the symlink is
 # inside the operator's own served tree, which 3.4.x follows.

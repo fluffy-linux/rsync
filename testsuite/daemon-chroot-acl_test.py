@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/daemon-chroot-acl.test.
 #
 # Regression test for GHSA-rjfm-3w2m-jf4f: a hostname-based "hosts deny"

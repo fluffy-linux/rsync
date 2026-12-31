@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for KI-53: iwildmatch() must fold case on BOTH the text and the
 # pattern.  The old dowild() folded only the text char, so an upper-case pattern
 # token (e.g. a daemon "hosts deny = *.BADDOMAIN.COM") failed to match a

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --copy-dest parent-component symlink-race: out-of-tree basis read-leak.
 #
 # With --copy-dest, rsync stats the alt-dest basis and, on an exact match, copies

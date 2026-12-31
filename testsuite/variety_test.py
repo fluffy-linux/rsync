@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Differential regression test: introducing the current rsync on EITHER side of
 # a transfer must not change the destination tree that an all-old (e.g. 3.2.7)
 # transfer would produce, for a "variety tree" exercising every inode type rsync

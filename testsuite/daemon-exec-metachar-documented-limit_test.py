@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """The hook metacharacter refusal applies to operator values too, as documented.
 
 rsyncd.conf(5) states this under `pre-xfer exec`: a %VAR% expanded into a hook

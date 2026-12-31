@@ -1,4 +1,4 @@
-#!/usr/bin/awk -f
+#!/sw/gawk/bin/awk -f
 
 # The caller must pass args: -v hfile=NAME rsync.1.md
 

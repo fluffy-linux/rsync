@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Symlink-race (TOCTOU) LPE in the receiver's ACL-apply path.
 #
 # rsync applies a received ACL with the path-based sys_acl_set_file() ->

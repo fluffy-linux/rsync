@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a NULL-pointer deref in hash_search() (match.c): the
 # check_want_i adjacent-match optimisation substitutes i = want_i after matching
 # sum1 and sum2, but -- unlike the main chain loop and the aligned_i path -- did

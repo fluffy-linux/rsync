@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Exercise the DPC_MAXDEPTH (64) boundary of the held ancestor-dirfd cache.
 #
 # The receiver/generator (get_dir_fd) and the sender (held_dir_path_fd) resolve

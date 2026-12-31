@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Property-level coverage of --backup / --suffix / --backup-dir at depth.
 
 backup_test.py is the ported regression test (2 levels, no custom suffix); this

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/fuzzy.test.
 #
 # Test --fuzzy: with a matching-content file already in the destination

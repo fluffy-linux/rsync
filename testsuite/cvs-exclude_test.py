@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -C / --cvs-exclude at depth.
 
 -C ignores the usual CVS cruft (object files, core, editor backups, VCS dirs,

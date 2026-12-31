@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # The daemon exclude/filter is name-based, not a symlink boundary: an xattr (-X)
 # write on a pre-existing excluded leaf reached through an in-tree directory
 # symlink IS performed, as in stock rsync (3.2.7).  Like symlink-exclude-meta but

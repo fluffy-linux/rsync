@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Reverse-direction version-mixing smoke test: OLD client <-> CURRENT daemon.
 #
 # Every other two-sided test drives with the current binary and uses the old

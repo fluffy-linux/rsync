@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/daemon-gzip-upload.test.
 #
 # Upload a file tree over a compressed connection to a test daemon.

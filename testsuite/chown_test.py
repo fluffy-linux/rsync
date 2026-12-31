@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/chown.test (and, via a symlink installed by
 # the Makefile as chown-fake_test.py, of testsuite/chown-fake.test).
 #

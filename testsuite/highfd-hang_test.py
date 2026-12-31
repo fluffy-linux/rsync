@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Regression test for issue #231: high-numbered I/O descriptors.
 
 rsync's I/O readiness loops used to call select() with fd_set bitmaps, which can

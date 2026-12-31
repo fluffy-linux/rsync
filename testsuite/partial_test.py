@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --partial / --partial-dir at depth and across directory
 boundaries.
 

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a receiver NULL-deref on a transfer-phase index that
 # targets a cleared file-list entry (receiver.c recv_files).
 #

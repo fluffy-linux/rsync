@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/bare-do-open-symlink-race.test.
 #
 # Codex audit Findings 3b, 3c-symlink and 3c-mknod: bare do_open /

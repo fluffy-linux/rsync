@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --max-size / --min-size at depth.
 
 A small and a large file at every level; --max-size must transfer only the

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression: `rsync -a` (implies --specials via -D) of a tree with a NESTED
 # unix socket must not fail the whole transfer on platforms that cannot create
 # a socket in a subdirectory race-safely (no bindat(): the BSDs, macOS,

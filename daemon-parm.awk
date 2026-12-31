@@ -1,4 +1,4 @@
-#!/usr/bin/awk -f
+#!/sw/gawk/bin/awk -f
 
 # The caller must pass arg: daemon-parm.txt
 # The resulting code is output into daemon-parm.h

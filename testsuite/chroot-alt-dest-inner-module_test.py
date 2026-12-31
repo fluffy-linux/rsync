@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 import shutil
 
 from rsyncfns import run_checked, setup_chroot_inner

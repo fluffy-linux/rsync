@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/sw/python/bin/python3
 # Regression test for run5 0025: a daemon-as-sender with -c and a module
 # `log format` containing %C read F_SUM(file) in log_formatted(), but
 # start_server() never set sender_keeps_checksum, so make_file() reserved no

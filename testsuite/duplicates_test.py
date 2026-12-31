@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/duplicates.test.
 #
 # The same source directory can be listed many times on the command line

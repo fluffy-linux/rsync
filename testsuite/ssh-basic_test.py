@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/ssh-basic.test.
 #
 # Basic two-step "remote shell" transfer via lsh.sh (or real ssh if

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression: a daemon subdir pull in a symlink-following mode must still follow
 # an IN-MODULE symlink whose relative target climbs with ".." to a sibling that
 # stays inside the module.

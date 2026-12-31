@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """An rrsync restricted dir must bound the merge files the peer can name.
 
 Filter rules travel over the protocol rather than in the argv rrsync validates,

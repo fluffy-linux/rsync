@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --partial-dir symlink policy (absolute, parent-component), create and reuse.
 #
 # With --delay-updates the receiver stages every file in the --partial-dir before

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A near-INT_MAX I/O timeout must not overflow set_io_timeout() into a tight CPU
 # loop.  Reported by z3r0s (github z3r0s6), 2026-07.
 #

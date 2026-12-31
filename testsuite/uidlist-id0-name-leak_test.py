@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """KI-25: send_one_list leaks the id-0 (root) name string.
 
 uidlist.c:send_one_list, when xmit_id0_names is negotiated, passes

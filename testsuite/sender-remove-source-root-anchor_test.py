@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """An absolute --relative cleanup must not be re-anchored at the sender's CWD.
 
 secure_sender_parent_fd() resolved the parent of an absolute --relative name

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """xrsync.py -- a small, runnable rsync client built on rsync_proto.py.
 
 It speaks the rsync daemon protocol (host::module/path or rsync://host/module/

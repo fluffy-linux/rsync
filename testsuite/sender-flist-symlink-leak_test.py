@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/sender-flist-symlink-leak.test.
 #
 # Regression test for codex re-check finding: the sender-side file-list

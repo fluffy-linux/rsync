@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 from rsyncfns import claim_ports, require_tcp
 from rsyncfns import make_proxy_server, run_proxy_probe
 

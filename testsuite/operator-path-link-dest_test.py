@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --link-dest symlink policy matrix.  A followed --link-dest symlink lets the
 # basis lookup read an out-of-tree directory and HARDLINK dest files to it.  The
 # operator-path ownership walk must follow only uid0/euid-owned symlinks (abs and

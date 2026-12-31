@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # rrsync (the SSH-restricted-rsync wrapper) must close its realpath-vs-exec
 # TOCTOU window so an attacker cannot flip a path component after rrsync's
 # validation but before the spawned rsync resolves it.

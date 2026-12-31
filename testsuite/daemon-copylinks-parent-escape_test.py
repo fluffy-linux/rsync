@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """--copy-links may follow ".." inside the module, but never out of it.
 
 Allowing a parent-relative symlink target to resolve at all is a loosening:

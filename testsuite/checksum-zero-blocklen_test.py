@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A malicious RECEIVER (its generator) can put a count>0 / blength=0 checksum
 # header on the receiver->sender path; the sender's read_sum_head() (io.c) then
 # computes with a zero block length. read_sum_head() guards this with

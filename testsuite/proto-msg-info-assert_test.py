@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a remotely-reachable abort in rwrite() (log.c): a daemon
 # receiver child (am_server=1, am_generator=0, send_msgs_to_gen=1) that receives
 # a MSG_INFO/MSG_ERROR frame from the wire calls rwrite() with

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Source-tree parent-component symlink race (TOCTOU) -- scenarios 1 & 3.
 #
 # An unprivileged user who controls a subtree of the SOURCE races a parent

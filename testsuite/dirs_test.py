@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -d / --dirs: transfer directories without recursing into them.
 
 -d copies the entries directly named (or directly inside a trailing-slash

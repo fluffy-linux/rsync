@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage: RSYNC_PROXY HTTP CONNECT support (socket.c
 establish_proxy_connection() + open_socket_out()'s proxy branch +
 authenticate.c base64_encode() Proxy-Authorization).

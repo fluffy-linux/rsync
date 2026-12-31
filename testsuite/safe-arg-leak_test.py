@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for KI-54: safe_arg() in filename mode (opt==NULL) must not leak
 # an uninitialized heap byte.  The escape counter and the writer disagreed on a
 # backslash before a wildcard / a trailing backslash (the strchr(WILD_CHARS,'\0')

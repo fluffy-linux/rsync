@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Server-controlled alternate-basis xname must stay confined to the operator
 # basedir on the client.  Reported by z3r0s (github z3r0s6), 2026-07.
 #

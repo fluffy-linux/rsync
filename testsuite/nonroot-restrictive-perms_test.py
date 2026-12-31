@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage: the generator/delete chmod-around-restrictive-perms paths.
 
 generator.c gen_entry_chmod() and delete.c del_chmod() only fire when

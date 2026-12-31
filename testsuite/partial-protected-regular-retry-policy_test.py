@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """PoC: EACCES recovery must retain partial-dir ownership policy.
 
 The one-inplace partial path is initially opened through the operator ownership

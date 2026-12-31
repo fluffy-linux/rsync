@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/hardlinks.test.
 #
 # Verify rsync -H detects hard links and re-creates them on the receiver.

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: assorted rsyncd.conf module/global options whose code
 paths the suite never exercised.  One test, many small option-gates --
 each is a handful of lines but together they were a measurable gap.

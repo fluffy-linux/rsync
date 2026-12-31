@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Destination chdir symlink defense (cross-uid) -- ABSOLUTE destination.
 #
 # A non-daemon receiver chdir()s into the operator-named destination.  change_dir()

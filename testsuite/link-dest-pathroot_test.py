@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Functional regression: a relative --link-dest=../sibling against a daemon
 # module with `path = /` (the intersection of #897 and #915).
 #

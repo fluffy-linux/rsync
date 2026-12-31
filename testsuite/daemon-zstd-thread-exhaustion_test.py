@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A daemon client must not control an unbounded Zstandard worker count.
 
 The daemon parses the peer-supplied server argv, so a client that names a

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A raced LAST component must not leak outside content through an rrsync pull.
 
 rrsync inode-pins the components above a sender argument's last one, but not

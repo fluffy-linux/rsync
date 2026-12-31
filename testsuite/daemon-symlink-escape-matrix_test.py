@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Lock down daemon in-module-symlink resolution for a writable, non-chroot
 module, across every combination of:
 

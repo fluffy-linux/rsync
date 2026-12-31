@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --inplace --backup-dir symlink policy matrix.
 #
 # With --inplace the generator makes the backup itself (it bypasses

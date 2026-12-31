@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -R implied directories and --no-implied-dirs at depth.
 
 With -R the directories implied by a source path are recreated at the

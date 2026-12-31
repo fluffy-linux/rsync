@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon must not let a peer-supplied --backup-dir reach the module's EXCLUDED
 # subtree via a symlink.  (Reported by Omar Elsayed.)
 #

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/atimes.test.
 #
 # Test that rsync preserves source atimes when the binary was built with

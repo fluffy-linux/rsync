@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """The support utility must start on the suite's supported Python."""
 
 import os

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """``refuse options = compress-threads`` must also refuse its ``--zt`` alias.
 
 set_refuse_options() stopped after the first exact long-option match, so the

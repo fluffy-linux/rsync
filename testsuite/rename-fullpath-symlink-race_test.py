@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Receiver write-escape via a symlink race on finish_transfer()'s tmp->final
 # rename when an absolute --temp-dir (or --partial-dir) is in use.
 #

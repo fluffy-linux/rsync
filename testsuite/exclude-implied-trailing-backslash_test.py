@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a 1-byte heap overflow in add_implied_include()
 # (exclude.c). Phase 1 classifies a '\' via !strchr("*[?", cp[1]); strchr()
 # returns the literal's NUL terminator when cp[1] == '\0', so a TRAILING

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # rsync -aR (--relative) must transfer file CONTENT, not just the directory tree.
 #
 # Regression for a 3.5.0-dev sender bug: the symlink-race-confined content open

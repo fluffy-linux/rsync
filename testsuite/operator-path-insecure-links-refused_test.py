@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon must DROP the connection if a client passes --insecure-links over the
 # protocol.  --insecure-links is a local-only opt-out; a client must never be
 # able to disable the daemon's symlink confinement, so even attempting it is a

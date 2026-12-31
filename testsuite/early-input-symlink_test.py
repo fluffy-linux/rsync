@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Client --early-input=PATH must not follow planted symlinks at attacker-
 # controlled path components.
 #

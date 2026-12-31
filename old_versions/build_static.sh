@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 # Build a static rsync binary from a historical git tag, for cross-version
 # behaviour testing. Produces ./rsync_<version> in this directory.
 #

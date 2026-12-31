@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a stale-dir_flist use-after-free on a sub-flist marker
 # sent after every flist has been freed (flist.c recv_file_list).
 #

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A DIRECTORY-only module exclude (exclude = /public/pdir/) must not be
 # bypassable by creating that dir through a peer --partial-dir symlink.
 # (Codex-review follow-up.)  The partial dir does not exist yet, so the leaf is

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon module-exclude bypass via a DEEPER in-tree directory symlink (not the
 # destination argument).  (Probe for codex's "per-chdir physical tracking"
 # concern.)

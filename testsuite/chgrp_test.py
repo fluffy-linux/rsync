@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/chgrp.test.
 #
 # Test that -g preserves group ownership when the user is a member of the

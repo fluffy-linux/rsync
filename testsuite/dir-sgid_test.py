@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/dir-sgid.test.
 #
 # Check that rsync obeys the setgid bit on the destination's parent

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for unbounded recursion in read_a_msg() (io.c). read_a_msg()
 # sets iobuf.in_multiplexed = -1 on entry so that any perform_io() reached while
 # the message body is consumed will not re-enter read_a_msg(). The MSG_NOOP (and

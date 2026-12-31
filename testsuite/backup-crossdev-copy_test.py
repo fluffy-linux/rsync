@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage: backup.c make_backup() copy-fallback for non-regular files.
 
 make_backup() first tries link_or_rename() -- hard-link, then rename --

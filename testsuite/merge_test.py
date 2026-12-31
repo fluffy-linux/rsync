@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/merge.test.
 #
 # Verify that rsync merges files from multiple source directories into a

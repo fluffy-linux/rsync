@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon module-exclude bypass via an in-DESTINATION symlink that appears as a
 # PATH COMPONENT of a transferred file (not as the destination argument).
 # (Probe for the broader variant of the symlink-exclude finding.)

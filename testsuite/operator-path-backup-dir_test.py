@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --backup-dir symlink policy matrix.  An operator --backup-dir must follow a
 # symlink only when owned by uid 0 or the euid, refusing an attacker's plant --
 # absolute AND relative, leaf and parent, with --insecure-links as the local

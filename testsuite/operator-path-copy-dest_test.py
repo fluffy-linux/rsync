@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --copy-dest symlink policy matrix.  A followed --copy-dest symlink lets the
 # basis lookup read an out-of-tree directory and COPY a matching file from it
 # into dest.  The basis here has the same size+mtime but DISTINCT content, so a

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/acls-default.test.
 #
 # Test that rsync obeys POSIX default ACLs on the destination's parent

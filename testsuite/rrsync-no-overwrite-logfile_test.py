@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """rrsync -no-overwrite must not let the peer append to an existing file."""
 
 import os

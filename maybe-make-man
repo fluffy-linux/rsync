@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 if [ $# != 1 ]; then
     echo "Usage: $0 NAME.NUM.md" 1>&2

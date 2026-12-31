@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Finding [27]: rsync's remote-shell argument quoting (SHELL_CHARS in options.c)
 # omitted the newline/CR command separators, so a newline in a remote path could
 # inject a separate command into the remote shell.  The test rsh support/lsh.sh

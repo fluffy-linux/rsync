@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """rrsync -no-overwrite must not let backup publication overwrite a protected file.
 
 --ignore-existing protects the live destination, but a backup published onto a

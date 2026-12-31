@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon 'auth digest' floor: refuse an auth digest weaker than a configured minimum.
 
 The daemon picks the auth challenge-response digest from the client's

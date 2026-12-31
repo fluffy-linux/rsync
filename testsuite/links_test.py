@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of symlink-handling options -l / -L / -k at depth.
 
   -l (--links)         copy a symlink as a symlink (target preserved);

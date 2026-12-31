@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A leaf-level module exclude (e.g. exclude = /public/f0, where the dir /public
 # is itself served) must not be bypassable by a peer-supplied --partial-dir/
 # --backup-dir symlink.  (Codex-review follow-up to Omar Elsayed's findings.)

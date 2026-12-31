@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # rsync -aR of a source file whose path goes through an IN-TREE symlinked parent
 # directory must transfer the file -- the symlink is part of the operator's own
 # source tree, which 3.4.x follows.

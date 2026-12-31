@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --compare-dest symlink policy matrix.  A followed --compare-dest symlink lets
 # the basis lookup read an out-of-tree directory; a match there makes rsync treat
 # the file as already present and SKIP creating it in dest (out-of-tree read).

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/exclude.test (and, via a Makefile-built
 # symlink, of exclude-lsh.test).
 #

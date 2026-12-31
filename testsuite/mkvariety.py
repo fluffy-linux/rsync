@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Generate a "variety tree" for manual inspection and ad-hoc rsync testing.
 
 Builds exactly the tree that rsyncfns.make_variety_tree() produces for the

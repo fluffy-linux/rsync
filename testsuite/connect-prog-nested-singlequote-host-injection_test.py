@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """RSYNC_CONNECT_PROG host quoting composes unsafely with single quotes.
 
 %H is substituted into a command string that a shell runs; a program of the

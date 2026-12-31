@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Regression test: `%%` in --out-format outputs a literal `%`.
 
 # Verifies: SW-REQ-166

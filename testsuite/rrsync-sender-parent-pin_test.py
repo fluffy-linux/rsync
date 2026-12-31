@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A sender leaf rrsync never opens must still resolve beneath a pinned parent.
 
 rrsync deliberately does not content-open a sender argument whose leaf is not a

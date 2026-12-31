@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A refuse rule naming one spelling of an option must cover the others.
 
 --del and --delete-during are the same capability written two ways, but the

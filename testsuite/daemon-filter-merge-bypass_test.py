@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon-side --filter merge-file bypasses the module's daemon_filter_list.
 #
 # Threat (Mitchell Benjamin report, May 2026):

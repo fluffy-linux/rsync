@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/batch-mode.test.
 #
 # Test rsync's --write-batch / --read-batch / --only-write-batch flags,

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Exercise the absolute deadline on peer-controlled daemon handshake reads.
 
 The deadline is separate from the transfer's idle timeout.  These probes cover

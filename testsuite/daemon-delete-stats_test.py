@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon upload delete stats report deleted files."""
 
 import subprocess

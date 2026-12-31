@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/rename-mixed-parent-symlink-race.test.
 #
 # Regression test for do_rename_at() mixed top-level/slashed paths.

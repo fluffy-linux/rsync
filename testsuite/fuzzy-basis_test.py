@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --fuzzy basis selection scoring (util1.c fuzzy_distance).
 
 When the destination has no exact match for a source file, --fuzzy makes the

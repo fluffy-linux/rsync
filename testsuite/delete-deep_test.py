@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of the --delete family at depth, plus --max-delete, --existing and
 --ignore-existing.
 

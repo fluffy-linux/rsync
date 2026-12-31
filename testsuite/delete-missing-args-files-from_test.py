@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Functional regression: --delete-missing-args with --files-from aborts the
 # transfer with "invalid file mode 00 ... protocol incompatibility (code 2)"
 # instead of deleting the entries that are missing on the sender.

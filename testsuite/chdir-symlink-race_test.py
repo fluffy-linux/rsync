@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/chdir-symlink-race.test.
 #
 # Regression test for the symlink-TOCTOU bug at the receiver's chdir().

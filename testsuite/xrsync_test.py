@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Tests for xrsync.py -- the small runnable rsync client built on rsync_proto.
 # Drives a real rsyncd through xrsync's own code paths (in-process main()):
 #   * list     -- the module's entries appear, sorted, with the symlink target

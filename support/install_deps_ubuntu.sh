@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # install script for build dependencies for ubuntu/debian systems
 

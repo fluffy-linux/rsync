@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --relative directory-entry creation escapes the tree via make_path().
 #
 # Companion to relative-mkpath-symlink_test.py for the SECOND make_path() call

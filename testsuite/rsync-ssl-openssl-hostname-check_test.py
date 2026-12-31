@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Companion to rsync-ssl-stunnel-hostname-check for the openssl backend.  The
 # openssl arm has always passed -verify_hostname $hostname (3.4.x onward), so the
 # hostname identity is bound by default.  This test locks that in AND checks the

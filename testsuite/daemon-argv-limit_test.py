@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 import socket
 
 from rsyncfns import SCRATCHDIR, claim_ports, require_tcp, start_rsyncd, test_fail

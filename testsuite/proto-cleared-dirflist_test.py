@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a receiver NULL-deref on a sub-flist whose dir index
 # targets a cleared dir_flist entry (flist.c recv_file_list).
 #

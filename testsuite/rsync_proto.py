@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Minimal pure-Python implementation of the rsync *client/sender* side of the
 daemon protocol -- enough to push a (possibly malformed) file list to a real
 rsync daemon receiver over a TCP socket.

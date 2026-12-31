@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/mkpath.test.
 #
 # Test the rsync --mkpath option: it should create any missing intermediate

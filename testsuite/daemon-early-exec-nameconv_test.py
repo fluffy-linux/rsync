@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: `early exec` and `name converter` module hooks.
 
 daemon-exec_test.py covers pre-xfer/post-xfer exec; this fills in the other

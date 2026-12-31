@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Regression: a short transfer checksum must not over-state the block s2length.
 
 A full-checksum (--append-verify redo) pass computes the strong block sum length

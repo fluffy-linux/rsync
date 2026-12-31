@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon ancillary opens (motd / early-input / lock / --config rsyncd.conf)
 # must not follow planted symlinks at attacker-controlled path components.
 #

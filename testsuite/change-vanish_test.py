@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Change-while-transferring: a source file that is DELETED between flist-scan
 # and send.  rsync's documented behaviour is to warn ("file has vanished") and
 # continue (exit 24), not to abort the whole run.  This guards that a vanished

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for issue #880 (and the dry-run itemize regression that the
 # first proposed fix, PR #952, would have introduced).
 #

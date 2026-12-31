@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/00-hello.test.
 #
 # Foundational smoke test: --version / --info=help / --debug=help all

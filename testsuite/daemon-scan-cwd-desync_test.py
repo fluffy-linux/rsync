@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon directory scan must anchor confinement at the module root by IDENTITY,
 # not by climbing ".." up from the cwd by the lexical curr_dir depth.
 #

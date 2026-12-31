@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon-side `name converter` empty-line response is treated as success
 # with id=0, mapping unknown sender names to uid/gid 0.
 #

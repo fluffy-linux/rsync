@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Non-daemon (local) transfer: parent-component symlink-race confinement.
 #
 # A NON-daemon transfer -- whose

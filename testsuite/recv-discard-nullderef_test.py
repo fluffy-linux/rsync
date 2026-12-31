@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a receiver NULL-deref on the delta DISCARD path.
 #
 # In receiver.c receive_data(), a block-MATCH token that arrives while the

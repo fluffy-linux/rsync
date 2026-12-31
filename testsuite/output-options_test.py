@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Breadth coverage of the output / reporting options.
 
 These options control rsync's OUTPUT, not its path handling, so they are

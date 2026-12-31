@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: module path, read only, write only, list.
 
 Drives a loopback daemon (secure stdio-pipe transport by default) and checks

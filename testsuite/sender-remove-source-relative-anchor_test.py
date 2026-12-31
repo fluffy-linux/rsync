@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Absolute --relative source cleanup must use the source's absolute parent."""
 
 import subprocess

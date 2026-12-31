@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/missing.test.
 #
 # Three regressions guarded by the missing_below logic rewrite:

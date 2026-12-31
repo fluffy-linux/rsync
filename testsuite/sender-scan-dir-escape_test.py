@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Source-tree directory-ENUMERATION escape via a parent-component symlink race.
 #
 # Companion to symlink-race-source (which races the sender's file CONTENT open).

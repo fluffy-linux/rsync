@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for issue #951.
 #
 # When rsync is built against a system zlib (no bundled Z_INSERT_ONLY

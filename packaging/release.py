@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 
 # Step-based release script for rsync.  Each step is a separate invocation
 # selected by a --step-N-XX option, so the maintainer drives the release

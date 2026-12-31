@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -X (xattrs) at depth.
 
 xattrs_test.py exercises a shallow tree; this companion sets a distinctive user

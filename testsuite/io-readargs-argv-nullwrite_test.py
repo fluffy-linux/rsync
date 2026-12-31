@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for an off-by-one heap write in read_args() (io.c). After the
 # '.' separator, read_args delegates argv growth to glob_expand(), which does
 # ENSURE_MEMSPACE(glob.argv, char *, glob.maxargs, glob.argc + 1) -- reserving

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """abdiff.py -- differential A/B regression hunter for rsync.
 
 Runs the same transfer with two rsync binaries (A = the build under test, e.g.

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/copy-dest-source-symlink.test.
 #
 # Regression test for codex audit Finding 3a: copy_file()'s source open

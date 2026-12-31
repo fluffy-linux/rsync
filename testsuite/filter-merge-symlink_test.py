@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Per-directory filter merge files (.cvsignore under -C, dir-merge rules)
 # must not follow a planted symlink at an attacker-controlled path.
 #

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 if [ -d rsync-and-debian ]; then
     rsync -aviOHFFc --del -f._filt . $SAMBA_HOST:/home/httpd/html/rsync/ "${@}"
 else

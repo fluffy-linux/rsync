@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 
 # config.sh.in 
 

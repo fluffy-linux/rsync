@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A malicious server must not be able to disable the client's --timeout.
 #
 # MSG_IO_TIMEOUT lets a peer ask the client to adopt a SHORTER I/O timeout (a

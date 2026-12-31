@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/rename-mixed-parent-transfer.test.
 #
 # End-to-end (real daemon transfer) companion to the unit-level

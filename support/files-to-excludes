@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # This script takes an input of filenames and outputs a set of include/exclude
 # directives that can be used by rsync to copy just the indicated files using
 # an --exclude-from=FILE or -f'. FILE' option. To be able to delete files on

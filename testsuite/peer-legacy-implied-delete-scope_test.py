@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Protocol 29 must not let a sender enlarge scoped --delete.
 
 The protocol-30 receiver downgrades an implied parent that a malicious sender

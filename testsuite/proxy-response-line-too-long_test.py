@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/proxy-response-line-too-long.test.
 #
 # Regression test for the off-by-one stack OOB write in

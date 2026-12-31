@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --relative implied-parent creation escapes the tree via make_path().
 #
 # Receiver write escape (scenario 2), in a

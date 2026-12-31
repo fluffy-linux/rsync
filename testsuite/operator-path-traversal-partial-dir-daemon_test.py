@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon --partial-dir ".." traversal into the module's excluded subtree, on a
 # `path = /` module.  (Reported by Omar Elsayed.)  The peer-supplied --partial-dir
 # climbs via ".." back into the excluded subtree; a staged partial must not land

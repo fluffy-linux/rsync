@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon: a `hosts deny` hostname token that cannot be resolved must fail CLOSED.
 
 KI-43 / sibling of CVE-2026-43617 (access.c).  match_hostname() does a forward

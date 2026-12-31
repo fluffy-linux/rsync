@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A peer value carrying shell syntax must not reach a shell-executed hook.
 
 Context-aware quoting is only correct for a single level of shell parsing, and

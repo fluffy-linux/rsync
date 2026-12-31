@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Normal-operation test for --backup / --backup-dir, modelling the maintainer's
 # long-standing incremental rsync backup script.  Each run mirrors SRC -> MIRROR
 # with  -a --sparse --exclude-from=FILE --delete --delete-excluded  and

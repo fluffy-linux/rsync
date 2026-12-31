@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/unsafe-links.test.
 #
 # Verifies the three relevant policies for "unsafe" (escape-the-tree) symlinks:

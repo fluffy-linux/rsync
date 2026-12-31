@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/chmod-symlink-race.test.
 #
 # Regression test for the symlink-TOCTOU class of bug applied to chmod()

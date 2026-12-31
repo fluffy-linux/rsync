@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A pull with a local --files-from must work through rrsync.
 
 `rsync -a --files-from=LIST host:. dest/` does not send the list file to the

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """KI-17: start_inband_exchange leaks modname on early error returns.
 
 clientserver.c:start_inband_exchange allocates `modname` (new_array) and frees

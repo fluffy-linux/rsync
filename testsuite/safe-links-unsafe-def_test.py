@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Pin what `--safe-links` / `--copy-unsafe-links` call an "unsafe" symlink, and
 the "top of the transfer" cut-off.
 

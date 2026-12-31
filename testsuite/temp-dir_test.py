@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --temp-dir (-T) at depth and across directory boundaries.
 
 --temp-dir tells the receiver to create its scratch/temp copies in DIR rather

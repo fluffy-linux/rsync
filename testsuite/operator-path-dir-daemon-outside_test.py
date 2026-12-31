@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon must not let a peer-supplied --partial-dir/--backup-dir symlink resolve
 # OUTSIDE the served module at all (not just into an excluded subtree).
 # (Companion to the exclude-bypass tests; reported via Omar Elsayed's findings.)

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """KI-23: recv_generator leaks real_sx ACL data on the directory path.
 
 In generator.c:recv_generator the directory branch calls set_file_attrs() on

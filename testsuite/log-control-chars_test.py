@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression for KI-51/52: the log file must escape control characters in a
 # (possibly attacker-controlled) filename, so an admin who cat's the log can't
 # have terminal escapes injected (CWE-117).  Covers both C0 (< 0x20) and the C1

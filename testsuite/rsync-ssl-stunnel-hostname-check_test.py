@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Finding (codex scan, CWE-295 improper certificate validation): in stunnel mode
 # rsync-ssl emitted "verifyChain = yes" + "CAfile" but NO "checkHost" directive,
 # so the TLS session validated the certificate CHAIN but not its HOSTNAME.  An

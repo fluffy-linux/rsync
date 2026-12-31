@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Self-test / bitrot guard for the pure-Python rsync sender (rsync_proto.py).
 #
 # rsync_proto.py is a second, hand-written implementation of the rsync

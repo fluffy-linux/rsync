@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --write-batch symlink policy matrix (batch.c open site, shared with
 # --read-batch / --only-write-batch).  Already refuses a foreign-owned symlink
 # but does not honor --insecure-links -- RED on the insecure cells.

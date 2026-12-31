@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """PoC: EACCES recovery must retain partial-dir ownership policy (Linux).
 
 Linux twin of partial-protected-regular-retry-policy_test.py, which runs only

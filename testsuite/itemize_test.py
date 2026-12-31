@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/itemize.test.
 #
 # Test the output of various copy commands to ensure itemized output

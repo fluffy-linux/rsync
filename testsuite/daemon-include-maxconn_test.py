@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: rsyncd.conf `&include`/`&merge` directives + `max connections`.
 
 Covers:

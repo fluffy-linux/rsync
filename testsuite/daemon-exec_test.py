@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: pre-xfer exec and post-xfer exec.
 
 A module's pre-xfer/post-xfer exec hooks must run with the documented

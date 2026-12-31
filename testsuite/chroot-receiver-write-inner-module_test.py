@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 from rsyncfns import run_checked, setup_chroot_inner
 from rsyncfns import rsync_argv, test_fail
 

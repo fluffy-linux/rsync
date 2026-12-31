@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 #
 # Test that --partial and --delay-updates work as expected when then
 # permissions of the destination file prevent writing to it.

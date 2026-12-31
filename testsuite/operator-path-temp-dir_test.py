@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --temp-dir symlink policy matrix.  A followed --temp-dir symlink makes the
 # receiver create its scratch temp file in an out-of-tree directory (the data is
 # written there, then renamed to dest).  The temp is renamed away, so we detect

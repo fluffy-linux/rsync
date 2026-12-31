@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon --copy-links must follow a safe parent-relative symlink target."""
 
 import os

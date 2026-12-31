@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --groupmap / --chown / --usermap / -o at depth.
 
 Remapping is applied to a file AND a directory at every level. As root we can

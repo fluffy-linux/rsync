@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Change-while-transferring: a source file that SHRINKS between flist-scan and
 # send.  The flist records the large size; the sender re-stats and maps the
 # smaller current size (sender.c do_fstat/map_file/match_sums), so it sends

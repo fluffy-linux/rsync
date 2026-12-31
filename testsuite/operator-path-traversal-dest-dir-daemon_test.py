@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon destination ".." traversal into the module's excluded subtree, on a
 # `path = /` module.  (Reported by Omar Elsayed.)  The peer pushes to a dest that
 # climbs out of an in-module dir back into the excluded subtree via "..".

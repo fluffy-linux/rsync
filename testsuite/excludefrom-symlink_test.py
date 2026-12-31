@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --exclude-from / --include-from / --files-from / --filter=. file must not
 # follow planted symlinks at attacker-controlled path components.
 #

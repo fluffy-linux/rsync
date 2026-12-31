@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: refuse options (a named option, a wildcard, and the
 allow-list negation form).
 

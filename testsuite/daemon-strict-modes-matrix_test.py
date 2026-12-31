@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Pin the EXACT secrets-file permission contract enforced by `strict modes`.
 
 The rsyncd.conf(5) `strict modes` entry says the secrets file "must not be

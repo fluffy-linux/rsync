@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for unbounded merge-file include recursion in the filter
 # parser (exclude.c parse_filter_file <-> parse_filter_str).
 #

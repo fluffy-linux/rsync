@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # runtests.py's RSYNC_EXPECT_SKIPPED parser.  The per-platform expected-skip
 # lists live in testsuite/skiplist/*.txt and are referenced from the workflows
 # as @FILE, so a bug here silently weakens the skip oracle on every CI job (an

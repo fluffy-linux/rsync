@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a wild-pointer read via the first inc_recurse flist's
 # parent_ndx when dir_flist is empty (flist.c recv_file_list).
 #

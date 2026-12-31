@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --append and --append-verify at depth.
 
 --append assumes each destination file is a prefix of the (longer) source and

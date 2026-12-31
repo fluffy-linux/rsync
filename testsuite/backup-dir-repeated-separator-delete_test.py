@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Repeated backup-dir separators must not replace the backup directory."""
 
 import os

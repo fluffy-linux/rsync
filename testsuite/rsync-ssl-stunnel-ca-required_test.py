@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Finding [12] (CWE-295 improper certificate validation): in stunnel mode
 # rsync-ssl builds the stunnel client config with NO CA / verify directives when
 # RSYNC_SSL_CA_CERT is unset (rsync-ssl:88-99 leaves verify=""), so the TLS

@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/sw/python/bin/python3
 # Regression test for run5 0017: read_delay_line() mis-sized a '!'-prefixed
 # (DEL_NO_UID_WRITE) delete-delay entry by one byte, over-reading deldelay_buf
 # when a buffer-filling entry was the last one.  Drive --delete-delay over many

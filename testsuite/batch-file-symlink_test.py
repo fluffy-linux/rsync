@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --write-batch / --read-batch must not follow planted symlinks at
 # attacker-controlled path components.
 #

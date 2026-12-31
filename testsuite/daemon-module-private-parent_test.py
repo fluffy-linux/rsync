@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon must serve a module whose path lies under a directory the SERVED
 # (dropped-privilege) uid cannot traverse.
 #

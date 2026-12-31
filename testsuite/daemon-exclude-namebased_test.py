@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # The daemon exclude/filter matches the LOGICAL module-relative NAME, anchored at
 # the module root -- it is a visibility/tamper filter, not a physical-path
 # boundary.  rsyncd.conf(5) (filter parameter) says a subtree must be excluded

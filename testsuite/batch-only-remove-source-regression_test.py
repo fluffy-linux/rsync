@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A batch-only run must not remove a source it has not installed."""
 
 import os

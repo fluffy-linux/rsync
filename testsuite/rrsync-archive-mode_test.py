@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A subdir-restricted rrsync must accept a normal `rsync -a` transfer.
 #
 # A/B-discovered regression (abdiff: 3.5 rrsync vs 3.4.4 rrsync).  3.5 added 'D'

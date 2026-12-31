@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Non-daemon (local) --backup-dir parent-component symlink-race confinement, for
 # the case where a backup replaces a pre-existing backup directory (do_rmdir_at's
 # operator path: removing backup/sub/subN before writing the backed-up file).

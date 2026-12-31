@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # This script outputs either perl or python code that parses all possible options
 # that the code in options.c might send to the server.  The resulting code is then
 # included in the rrsync script.

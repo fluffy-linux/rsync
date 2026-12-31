@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression: a file that grows between file-list scan and data send must not
 # abort the whole transfer.
 #

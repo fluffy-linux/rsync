@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A leading comma in "auth users" must make splitting comma-only.
 
 rsyncd.conf(5) documents that when the auth users value starts with a comma,

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """PoC: shell-escaped %RSYNC_USER_NAME% is unsafe inside single quotes.
 
 expand_vars_shell_escape() produces a shell word of the form 'value'.  That is

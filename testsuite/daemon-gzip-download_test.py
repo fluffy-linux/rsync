@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/daemon-gzip-download.test.
 #
 # Download a file tree over a compressed connection from a test daemon.

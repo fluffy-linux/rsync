@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Security guard for the #915 re-anchor: a daemon receiver must NOT honour an
 # alt-basis dir whose `..` climbs OUT of the module.
 #

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression: a %RSYNC_*% reference in an ordinary daemon string param
 # (path/uid/gid/...) must expand to the RAW value, not be shell-quoted.
 #

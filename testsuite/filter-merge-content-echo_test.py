@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A merge file's contents must not come back in a filter syntax error.
 
 A per-directory merge rule names a file the peer chooses and that travels over

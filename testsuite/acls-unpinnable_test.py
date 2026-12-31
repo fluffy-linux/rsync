@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --acls must update a destination ACL even when the destination entry cannot be
 # pinned with O_RDONLY|O_NOFOLLOW -- e.g. a pre-existing no-owner-read (0300)
 # directory, whose held_fd open fails for a non-root receiver.

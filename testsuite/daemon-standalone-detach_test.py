@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: standalone detaching listener.
 
 Every other daemon test spawns rsyncd with `--no-detach --address=127.0.0.1

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/alt-dest-symlink-race.test.
 #
 # Regression test for the basedir-confinement gap in

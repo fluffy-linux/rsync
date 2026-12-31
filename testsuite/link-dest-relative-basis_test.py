@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Functional regression: a RELATIVE alt-basis dir (--link-dest / --copy-dest /
 # --compare-dest = ../sibling) is silently ignored by a daemon receiver, so the
 # basis is never used -- every file is re-transferred instead of hard-linked /

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of the comparison/skip options at depth: -c, -I, --size-only,
 --modify-window.
 

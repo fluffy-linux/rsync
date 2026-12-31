@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Sibling of io-noop-flood-recursion: the same read_a_msg() re-entry bug reached
 # through MSG_NO_SEND instead of MSG_NOOP. The original fix deferred
 # iobuf.in_multiplexed = 1 only for MSG_NOOP/MSG_IO_ERROR, but the MSG_NO_SEND

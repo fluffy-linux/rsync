@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --stop-at (options.c parse_time) and --stop-after.
 
 --stop-at parses an absolute y-m-dTh:m time (parse_time): a future time is

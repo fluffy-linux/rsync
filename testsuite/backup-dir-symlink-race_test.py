@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Non-daemon (local) --backup-dir parent-component symlink-race confinement.
 #
 # Companion to nondaemon-symlink-race (which pins the DETERMINISTIC leaf case:

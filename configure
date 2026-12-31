@@ -1,4 +1,4 @@
-#!/bin/sh -e
+#!/sw/bash/bin/sh -e
 # This configure script ensures that the configure.sh script exists, and
 # if not, it tries to fetch rsync's generated files or build them.  We
 # then transfer control to the configure.sh script to do the real work.

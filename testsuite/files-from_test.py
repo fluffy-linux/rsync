@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/files-from.test.
 #
 # Verify that --files-from=LIST drives rsync correctly both for a plain

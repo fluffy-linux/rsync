@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Pin WHEN the daemon applies default symlink munging, by config regime.
 
 The rsyncd.conf(5) `use chroot` entry says:

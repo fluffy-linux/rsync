@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: exclude, incoming chmod, outgoing chmod (at depth).
 
 A daemon-side exclude must hide matching files everywhere in the module tree;

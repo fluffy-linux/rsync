@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Admin per-module opt-out: `insecure links = yes` (rsyncd.conf).
 #
 # A CLIENT can never switch off a daemon's symlink confinement -- that is the

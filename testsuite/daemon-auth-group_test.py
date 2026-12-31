@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: `auth users = @group` matching and `gid = *`.
 
 daemon-auth_test.py covers plain username auth; this exercises the

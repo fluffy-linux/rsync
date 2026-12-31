@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Destination config-path (--backup-dir) symlink confinement -- DETERMINISTIC.
 #
 # An attacker who controls a component of the destination plants a STATIC symlink

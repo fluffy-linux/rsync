@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a NULL-pointer deref in match_sums() (match.c): in
 # daemon-as-sender mode, send_files() leaves mbuf == NULL for an empty served
 # file (st.st_size == 0). For append_mode == 2 (--append-verify), match_sums()

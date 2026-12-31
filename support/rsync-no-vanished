@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/sw/bash/bin/bash
 
 REAL_RSYNC=/usr/bin/rsync
 IGNOREEXIT=24

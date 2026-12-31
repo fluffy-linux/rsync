@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/sw/python/bin/python3
 # Regression test for run5 0016: a --read-batch whose recorded stream-flags
 # enable a metadata class (xattrs/acls/uid/gid) that the reading command line
 # did not.  setup_protocol() used to compute xattrs_ndx BEFORE check_batch_flags()

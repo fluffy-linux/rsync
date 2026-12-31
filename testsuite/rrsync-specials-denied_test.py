@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Finding [26]: support/rrsync leaves -D / --specials enabled in a restricted
 # (non-"/") directory, so a restricted SSH user can have the spawned rsync
 # create special files (FIFOs, sockets; device nodes too if the receiver is

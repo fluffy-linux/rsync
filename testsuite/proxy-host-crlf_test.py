@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test: with RSYNC_PROXY set, a daemon host containing CR/LF must be
 # rejected before the HTTP CONNECT request is formatted, so an attacker can't
 # smuggle extra header/request lines into the client->proxy stream.

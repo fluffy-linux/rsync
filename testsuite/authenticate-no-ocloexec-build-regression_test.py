@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """authenticate.c must build on supported systems without O_CLOEXEC."""
 
 import os

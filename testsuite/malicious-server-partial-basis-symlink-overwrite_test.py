@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A malicious pull server must not redirect an in-place partial update.
 
 Protocol-30 peers advertise support for updating a partial basis in place.  The

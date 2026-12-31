@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A forced rrsync -wo endpoint must not return a local --files-from file."""
 
 import os

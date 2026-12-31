@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon module-exclude under-block via an ALLOWED symlinked chdir whose logical
 # path then mislabels descendants.  (Probe for codex residual #2.)
 #

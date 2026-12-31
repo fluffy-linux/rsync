@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: hosts allow / hosts deny IP and CIDR matching (access.c).
 
 access.c's make_mask / match_address / match_binary only run for a real TCP

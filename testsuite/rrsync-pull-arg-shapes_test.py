@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Every pull argument shape through rrsync must deliver what it names.
 
 rrsync inode-pins each validated argument so the exec'd rsync cannot be

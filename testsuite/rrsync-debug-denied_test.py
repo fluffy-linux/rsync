@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """rrsync must not let a peer turn on the server's --debug output.
 
 Defence in depth, not the fix: what actually stops a merge file's contents

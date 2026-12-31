@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A /./ inner-module chroot daemon must not use an out-of-inner-module file as a
 # --copy-dest basis (here reached via inner/linkparent -> ../outside).
 #

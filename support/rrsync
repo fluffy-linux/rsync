@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 
 # Restricts rsync to subdirectory declared in .ssh/authorized_keys.  See
 # the rrsync man page for details of how to make use of this script.

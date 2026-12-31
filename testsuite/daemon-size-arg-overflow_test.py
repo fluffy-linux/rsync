@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for an out-of-bounds write in options.c parse_size_arg().
 #
 # C99 snprintf() returns the number of bytes it *would* have written, so when

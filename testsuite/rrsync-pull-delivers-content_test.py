@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A pull through rrsync must deliver the file's CONTENT.
 
 rrsync inode-pins each validated transfer argument and rewrites the argument to

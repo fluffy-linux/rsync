@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Malicious daemon-sender expands --delete scope by flipping an implied
 # parent into a content-dir.
 #

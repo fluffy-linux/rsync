@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/alt-dest.test.
 #
 # Exercise rsync's --compare-dest, --copy-dest and --link-dest

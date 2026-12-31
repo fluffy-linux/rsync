@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """KI-73 regression: a `.cvsignore` containing only `!` (the clear-list token)
 must not abort rsync in -C (cvs-exclude) mode.
 

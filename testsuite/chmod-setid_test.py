@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression for KI-55: --chmod=a+s must set BOTH setuid and setgid (like
 # chmod(1)).  parse_chmod()'s 'a' clause used to leave the set-id bits unset, so
 # "a+s" fell through to setuid only.

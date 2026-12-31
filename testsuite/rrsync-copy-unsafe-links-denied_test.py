@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Finding [8] (CWE-59): support/rrsync leaves --copy-unsafe-links enabled in a
 # restricted (non-"/") directory.  A restricted SSH user who can request
 # --copy-unsafe-links can have the spawned rsync sender dereference a symlink

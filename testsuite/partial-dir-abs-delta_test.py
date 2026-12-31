@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression guard: a --no-whole-file delta whose basis is reached via an
 # ABSOLUTE --partial-dir must reconstruct correctly, not spuriously fail
 # verification and strand the data in the partial-dir.

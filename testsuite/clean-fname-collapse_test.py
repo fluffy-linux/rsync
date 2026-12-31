@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for KI-50: clean_fname(name, CFN_COLLAPSE_DOT_DOT_DIRS) must
 # collapse ".." components.  An off-by-one (*s=='/' should be s[-1]=='/'; s+1
 # should be s) left the collapse dead for every multi-component/absolute path.

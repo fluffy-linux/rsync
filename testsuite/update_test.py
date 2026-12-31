@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -u (--update) and --force at depth.
 
 -u skips any destination file that is newer than the source. --force lets rsync

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A leaf type race must not make the receiver chmod a directory.
 
 The secure resolver probes a non-directory leaf with ``O_DIRECTORY`` and then

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Finding [20] (CWE-88 argument injection): rsync-ssl expands an untrusted SSL
 # hostspec into the openssl/gnutls command line unquoted (rsync-ssl:146) and into
 # the stunnel heredoc config (rsync-ssl:154) with no character policy.  A hostname

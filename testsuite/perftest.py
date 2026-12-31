@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Compare the transfer performance of two rsync binaries (local <-> local).
 
 This is a standalone dev tool (run it directly, not via runtests.py) for

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon must NEVER honor a peer-forwarded --insecure-links: a client cannot be
 # allowed to switch off the daemon's symlink confinement (otherwise a malicious
 # client just always sends it).  rsync no longer forwards --insecure-links to the

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage: --fake-super -A stores/loads ACLs via the user.rsync.%aacl /
 %dacl xattrs (xattrs.c get_xattr_acl/set_xattr_acl/del_def_xattr_acl and the
 acls.c am_root<0 IVAL/SIVAL pack/unpack paths).

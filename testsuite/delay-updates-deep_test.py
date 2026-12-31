@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Property-level coverage of --delay-updates at depth.
 
 --delay-updates writes each updated file into a per-directory staging dir

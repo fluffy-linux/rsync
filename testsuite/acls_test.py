@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/acls.test.
 #
 # Test that rsync -A preserves POSIX ACLs across a transfer. Skips on

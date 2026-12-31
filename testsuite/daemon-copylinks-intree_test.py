@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A daemon sender must follow an in-tree symlink for -L/--copy-links.
 
 A read-only daemon module that contains a benign in-tree symlink (`lnk` ->

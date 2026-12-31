@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test: the generated --write-batch replay script must single-quote
 # every argument -- including an arg that starts with '-' and contains '=' (the
 # write_arg "--opt=" split) -- so shell metacharacters in a path (backtick or

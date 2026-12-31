@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A malicious sender must not reinterpret the destination root as a file.
 
 The receiver permits the synthetic "." entry as a top-level directory even

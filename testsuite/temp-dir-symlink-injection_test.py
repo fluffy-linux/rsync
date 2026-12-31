@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Absolute --temp-dir parent-component symlink-race: content injection.
 #
 # rsync stages each transferred file as a random-named temp in --temp-dir, then

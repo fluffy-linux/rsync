@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -H across directory boundaries.
 
 hardlinks_test.py exercises -H on sibling files at the tree root; this

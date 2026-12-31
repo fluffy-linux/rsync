@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """An in-band symlink at an alt-dest name must not read outside the restricted dir.
 
 --link-dest/--compare-dest/--copy-dest name a basis directory rsync only reads

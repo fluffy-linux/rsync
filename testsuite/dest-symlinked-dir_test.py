@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression: a non-daemon receiver must FOLLOW an absolute symlinked
 # destination directory -- the common `/backup -> /mnt/disk`, `/var/www ->
 # /srv/www` admin pattern that scripts/cron use with absolute paths.

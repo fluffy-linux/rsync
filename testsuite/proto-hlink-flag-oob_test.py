@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for the heap out-of-bounds WRITE in recv_file_entry()
 # (flist.c): a malicious sender that sets XMIT_HLINKED on a file even though
 # the receiver was not invoked with -H. recv_file_entry() reserves the

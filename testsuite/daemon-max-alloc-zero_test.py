@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon-mode: the server must reject a wire-supplied --max-alloc=0.
 
 max-alloc-zero-rejected_test.py only proves the *local* client refuses

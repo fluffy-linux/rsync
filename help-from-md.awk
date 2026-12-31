@@ -1,4 +1,4 @@
-#!/usr/bin/awk -f
+#!/sw/gawk/bin/awk -f
 
 # The caller must pass args: -v hfile=help-NAME.h NAME.NUM.md
 

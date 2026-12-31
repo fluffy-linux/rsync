@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: `use chroot = yes` and the `path = /outer/./inner`
 chroot-with-inner-subdir syntax.
 

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Fleet CI harness for rsync.
 
 Builds the committed HEAD of an rsync checkout on a fleet of remote machines

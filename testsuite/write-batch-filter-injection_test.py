@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test: the generated --write-batch replay script writes filter rules
 # into a `<<'#E#'` here-doc, one rule per line.  A filter pattern that contains
 # an embedded newline followed by a line equal to the here-doc terminator "#E#"

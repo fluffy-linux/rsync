@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Either use autoconf and autoheader to create configure.sh and config.h.in
 # or (optionally) fetch the latest development versions of generated files.
 #

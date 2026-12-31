@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for a peer-controlled assert() abort in match_gnums()
 # (hlink.c). With inc_recurse, a non-first hard-link entry carries
 # first_hlink_ndx as its gnum. recv_file_entry() only bounds it as

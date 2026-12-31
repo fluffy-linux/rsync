@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression guard for a source file changing size during send_files().
 #
 # The sender hardening for source reads now opens content through the confined

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -A (acls) at depth.
 
 acls_test.py exercises a shallow tree; this companion sets a distinctive POSIX

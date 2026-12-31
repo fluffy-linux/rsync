@@ -1,4 +1,4 @@
-#!/usr/bin/awk -f
+#!/sw/gawk/bin/awk -f
 
 BEGIN {
     while ((getline i < "proto.h") > 0) old_protos = old_protos ? old_protos "\n" i : i

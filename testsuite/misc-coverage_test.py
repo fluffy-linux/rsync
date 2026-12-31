@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage: cheap one-off paths no other test reaches.
 
   usage.c daemon_usage + help-rsyncd.h     -- rsync --daemon --help

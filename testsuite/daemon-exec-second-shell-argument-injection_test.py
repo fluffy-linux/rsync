@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A peer value with no EXECUTING character still selects a command.
 
 `pre-xfer exec = sh -c '.../%RSYNC_USER_NAME% ...'` re-parses the substituted

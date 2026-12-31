@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/trimslash.test.
 #
 # Test the tiny trimslash helper which strips trailing slashes from paths.

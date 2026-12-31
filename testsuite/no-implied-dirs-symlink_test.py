@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Pin the receiver-side symlink behaviour of -R `--no-implied-dirs`.
 
 The rsync(1) `--no-implied-dirs` entry describes the effect euphemistically:

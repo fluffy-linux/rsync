@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: auth users, secrets file, strict modes.
 
 A module with auth users + a secrets file must accept the right password,

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # abdiff helper: a "remote shell" that emulates an sshd forced-command of
 # `rrsync DIR`.  rsync invokes a remote shell as:
 #     <shell-words...> [ssh-opts] <host> <rsync --server ...>

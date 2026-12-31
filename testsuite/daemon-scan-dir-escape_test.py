@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon sender must not let a symlink-following mode (-L / --copy-dirlinks /
 # --copy-unsafe-links) escape the served MODULE during the directory scan.
 #

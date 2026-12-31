@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon --backup-dir ".." traversal into the module's excluded subtree, on a
 # `path = /` module.  (Reported by Omar Elsayed.)  Overwriting an existing dest
 # file triggers a backup of the OLD file; the peer-supplied --backup-dir climbs

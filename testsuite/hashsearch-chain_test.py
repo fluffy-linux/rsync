@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Regression test for issue #217: hash_search() must not blow up to O(N^2).
 
 A disk/VM image can contain a huge number of blocks that share the same weak

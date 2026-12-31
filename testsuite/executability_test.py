@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/executability.test.
 #
 # Test --executability (-E): -E should propagate only the executable bits

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A malicious DAEMON acting as the SENDER can put an oversized per-value xattr
 # datum_len in the file list it streams to a pulling client.  receive_xattr()
 # (xattrs.c) guards this: read_varint_size() bounds it to MAX_WIRE_XATTR_DATALEN

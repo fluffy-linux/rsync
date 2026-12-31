@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Companion to variety_test.py for the cases the user specifically called out:
 # the rsync CLIENT is started with a path that TRAVERSES a symlinked directory
 # component -- as sender (the source path) and as receiver (the destination

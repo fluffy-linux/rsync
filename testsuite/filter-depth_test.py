@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --exclude / --include / --filter / -F at depth.
 
 The interesting case for the resolver restructure is a per-directory merge file

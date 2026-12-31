@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Shell script for building Solaris package of rsync
 # Author: Jens Apel <jens.apel@web.de>
 # License: GPL

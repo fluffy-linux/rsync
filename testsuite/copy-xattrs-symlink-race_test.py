@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Symlink-race (TOCTOU) in a confined receiver's metadata xattr write.
 #
 # With -X and --copy-dest, when a basis file matches the source the generator

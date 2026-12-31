@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Functional regression: a daemon module with `path = /` (use chroot = no)
 # cannot send ANY file in 3.4.3 -- every read fails with "Invalid argument (22)".
 #

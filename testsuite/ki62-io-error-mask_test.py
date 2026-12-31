@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Verifies: SW-REQ-114
 #
 # When MSG_IO_ERROR arrives, io.c OR's the wire value into the local io_error.

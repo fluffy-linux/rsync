@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Non-daemon (local) --backup-dir parent-component symlink-race confinement, for
 # the case where the backed-up item is a symlink (do_symlink_at's operator path).
 #

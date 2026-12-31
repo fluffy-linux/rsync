@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/daemon-refuse-compress.test.
 #
 # A daemon module configured with "refuse options = compress" must

@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/sw/python/bin/python3
 # Regression tests for the run5 option/argv bound fixes: a hostile or
 # wrapper-built command line must not overflow a fixed buffer, underflow a
 # stack array, or exhaust the stack.  Each case used to crash (global-buffer-

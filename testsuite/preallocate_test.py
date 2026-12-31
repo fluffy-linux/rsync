@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of the file-allocation syscalls in syscall.c at depth:
 do_fallocate (--preallocate) and do_punch_hole (sparse writes).
 

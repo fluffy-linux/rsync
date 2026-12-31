@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """An aborted in-place update must not relax an existing file's mode.
 
 The proposed-3.5 receiver retries an EACCES output open by chmod'ing an

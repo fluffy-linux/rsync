@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -S (--sparse) at depth.
 
 A file with a large hole, several directory levels deep, should arrive sparse

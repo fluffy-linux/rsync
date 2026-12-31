@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --files-from symlink policy matrix (also covers the shared open site used by
 # --include-from / --exclude-from / --filter merge in exclude.c / options.c).
 # Already refuses a foreign-owned symlink but does not honor --insecure-links --

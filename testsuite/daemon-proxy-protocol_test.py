@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Exercise the daemon's HAProxy PROXY-protocol parser (clientname.c
 # read_proxy_protocol_header), the trusted-peer gate
 # (clientserver.c proxy_peer_allowed -> access.c allow_proxy_protocol_peer),

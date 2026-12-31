@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/safe-links.test.
 #
 # --safe-links must drop symlinks whose target escapes the transfer root.

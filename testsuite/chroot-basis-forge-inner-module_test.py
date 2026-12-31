@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Finding (codex review of [16-19]): the generator-side alt-dest basis stat is
 # confined for a /./ inner-module chroot, but the RECEIVER's delta-basis open
 # (secure_basis_open) bypassed confinement for any am_chrooted daemon. The

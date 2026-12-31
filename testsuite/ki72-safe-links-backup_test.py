@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # KI-72: --safe-links must be honored in the backup symlink hard-link path.
 # Verifies: SW-REQ-073
 #

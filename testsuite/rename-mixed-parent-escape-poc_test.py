@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/rename-mixed-parent-escape-poc.test.
 #
 # PoC for the 3.4.3 do_rename_at() mixed-parent fallback. The helper

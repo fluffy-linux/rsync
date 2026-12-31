@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -p (perms), -t (times) and --chmod at depth.
 
 Each attribute is set distinctively on a file AND a directory at every level of

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A daemon must confine a client's --link-dest/--compare-dest/--copy-dest basis
 dir to the served module (Leonid Bugaev May-2026 re-audit, KI-48 / CVE-53795
 surface; defense-in-depth guard).

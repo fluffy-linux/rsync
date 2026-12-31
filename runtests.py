@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 
 # Copyright (C) 2001, 2002 by Martin Pool <mbp@samba.org>
 # Copyright (C) 2003-2022 Wayne Davison

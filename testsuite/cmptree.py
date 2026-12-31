@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Compare two directory trees and print any differences.
 
 Reuses rsyncfns.compare_trees(), so it is special-file aware (never

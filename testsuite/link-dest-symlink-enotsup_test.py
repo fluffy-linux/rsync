@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """--link-dest must fall back to a copy when the destination refuses to
 hard-link a symlink, whatever the errno, and must report it only once.
 

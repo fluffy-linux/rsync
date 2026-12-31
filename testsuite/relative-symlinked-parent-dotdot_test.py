@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # rsync -aR through an in-tree symlinked parent whose target climbs with ".."
 # but stays BENEATH the transfer anchor must transfer the file.  This is the
 # RESOLVE_BENEATH rule: an in-tree ".." that does not rise above the root is

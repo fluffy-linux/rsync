@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Absolute symlink that *resolves inside* the copied tree, under --safe-links.
 #
 # This is the case that surprises users: a symlink and its referent live in

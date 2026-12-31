@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Daemon module-exclude bypass: metadata write on a PRE-EXISTING excluded leaf
 # reached through an in-tree directory symlink.  (Reported by codex.)
 #

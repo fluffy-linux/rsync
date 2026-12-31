@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 
 # This script transforms markdown files into html and (optionally) nroff. The
 # output files are written into the current directory named for the input file

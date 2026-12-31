@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression test for the hashtable size*node_size integer overflow (KI-11/12).
 #
 # hashtable_create() once computed the slot-array byte count in 32-bit int

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Breadth coverage of the algorithm-selection options at depth:
 --compress-choice / --compress-level / --skip-compress and
 --checksum-choice / --checksum-seed.

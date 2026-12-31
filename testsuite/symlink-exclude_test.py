@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # The daemon exclude/filter is a NAME-based listing/tamper filter, not a
 # physical-path security boundary: a peer that pushes through an in-module symlink
 # whose own name is not excluded reaches the excluded target.  This is the

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Regression guard for the module-confinement / exclude-aware operator-path
 # resolver: a LEGITIMATE absolute --partial-dir that lives inside the served
 # module (a real directory, no symlink, not excluded) must still work.  The

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of -O (--omit-dir-times) and -J (--omit-link-times) at depth.
 
 -O preserves file mtimes but leaves directory mtimes alone; -J does the same

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/hands.test.
 #
 # The canonical end-to-end transfer test: build a richly-populated source

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A malicious pull server must not enlarge --delete to the transfer root.
 
 For a scoped single-file pull, the synthetic ``.`` entry is not part of the

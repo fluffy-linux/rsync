@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Daemon coverage: munge symlinks.
 
 A module with "munge symlinks = yes" stores incoming symlinks with a

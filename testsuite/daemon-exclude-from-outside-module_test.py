@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A daemon's own "exclude from" file may live outside the module root.
 
 "exclude from" / "include from" / "filter" name operator-configured paths, and

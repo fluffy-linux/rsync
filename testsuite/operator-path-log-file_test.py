@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --log-file symlink policy matrix.  --log-file already refuses a foreign-owned
 # symlink (it uses the ownership walk), but it does NOT honor --insecure-links --
 # so this matrix is RED on the insecure cells: the local opt-out must restore

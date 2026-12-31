@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/simd-checksum.test.
 #
 # Run the simdtest helper, which compares the SIMD checksum

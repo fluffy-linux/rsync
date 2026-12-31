@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """A failed setgid request must not discard the ordinary directory mode.
 
 On macOS, mkdir(..., 02750) for a caller-owned directory whose inherited group

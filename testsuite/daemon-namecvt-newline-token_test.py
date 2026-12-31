@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # A daemon with `numeric ids = no` and a `name converter` maps the user/group
 # names a sender puts in the file list by piping each name to the converter
 # helper as a whitespace-and-newline-delimited token. A malicious sender that

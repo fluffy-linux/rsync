@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --inplace at depth.
 
 --inplace updates the destination file directly instead of writing a temp copy

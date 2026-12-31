@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # --keep-dirlinks (-K) into a symlinked destination directory must follow the
 # symlink and write into the real dir -- that is the entire purpose of -K
 # (treat a symlinked dir on the receiver as a dir; the #715 family).

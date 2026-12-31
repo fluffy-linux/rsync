@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 # Python rewrite of testsuite/unsafe-byname.test.
 #
 # Call directly into the t_unsafe helper (which wraps unsafe_symlink()) and

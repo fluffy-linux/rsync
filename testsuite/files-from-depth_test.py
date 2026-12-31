@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 """Coverage of --files-from, -0/--from0, --exclude-from, --include-from at depth.
 
 --files-from selects exactly the listed source-relative paths (creating their

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 from rsyncfns import SCRATCHDIR, rsync_argv
 from rsyncfns import expect_fail
 
