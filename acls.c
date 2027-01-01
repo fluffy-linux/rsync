@@ -21,6 +21,7 @@
 
 #include "rsync.h"
 #include "lib/sysacls.h"
+#include "lib/sysxattrs.h"
 #include "lib/acl.h"
 #ifdef HAVE_LIBACL_AT
 #include <fcntl.h>	/* AT_EMPTY_PATH / AT_SYMLINK_NOFOLLOW */
@@ -1460,6 +1461,9 @@ int default_perms_for_dir(const char *dir)
 	if (dir == NULL)
 		dir = ".";
 	perms = ACCESSPERMS & ~orig_umask;
+	/* Most directories have none, and then there is no need of libacl. */
+	if (getxattr(dir, "system.posix_acl_default", NULL, 0) < 0 && errno == ENODATA)
+		return perms;
 	/* Read the directory's default ACL.  If it has none, this will successfully return an empty ACL. */
 	sacl = sys_acl_get_file(dir, SMB_ACL_TYPE_DEFAULT);
 	if (sacl == NULL) {

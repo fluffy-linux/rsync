@@ -23,6 +23,7 @@
 #include "itypes.h"
 #include "ifuncs.h"
 #include <popt.h>
+#include "lib/late.h"
 
 extern int module_id;
 extern int local_server;
@@ -2118,6 +2119,13 @@ int parse_arguments(int *argc_p, const char ***argv_p)
 		usage(FINFO);
 		exit_cleanup(0);
 	}
+
+#ifdef HAVE_LIBACL
+	if (preserve_acls && late_acl()) {
+		snprintf(err_buf, sizeof err_buf, "--acls (-A): %s\n", late_acl());
+		goto cleanup;
+	}
+#endif
 
 	if (!compress_choice && do_compression > 1)
 		compress_choice = "zlibx";

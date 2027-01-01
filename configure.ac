@@ -1542,6 +1542,17 @@ case "$CC" in
     ;;
 esac
 
+# lib/late.c opens these libraries when a transfer needs them: nothing links
+# them.
+late=
+for lib in $LIBS; do
+    case $lib in
+    -lz|-lzstd|-llz4|-lcrypto|-lacl) ;;
+    *) late="$late $lib" ;;
+    esac
+done
+LIBS=$late
+
 AC_CONFIG_FILES([Makefile lib/dummy zlib/dummy popt/dummy shconfig])
 AC_OUTPUT
 

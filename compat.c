@@ -22,6 +22,7 @@
 #include "rsync.h"
 #include "itypes.h"
 #include "ifuncs.h"
+#include "lib/late.h"
 
 extern int am_server;
 extern int am_sender;
@@ -115,6 +116,44 @@ struct name_num_obj valid_compressions = {
 	"compress", NULL, 0, 0, valid_compressions_items
 };
 
+/* Why a compression can't be used: its library isn't there.  Or NULL. */
+static const char *compression_error(int num)
+{
+	switch (num) {
+#ifdef SUPPORT_LATE_ZLIB
+	case CPRES_ZLIB:
+	case CPRES_ZLIBX:
+		return late_zlib();
+#endif
+#ifdef SUPPORT_ZSTD
+	case CPRES_ZSTD:
+		return late_zstd();
+#endif
+#ifdef SUPPORT_LZ4
+	case CPRES_LZ4:
+		return late_lz4();
+#endif
+	}
+	return NULL;
+}
+
+static NORETURN void compression_missing(const char *name, const char *reason)
+{
+	rprintf(FERROR, "%s compression: %s\n", name, reason);
+	exit_cleanup(RERR_UNSUPPORTED);
+}
+
+/* Leave only the compressions whose libraries are there. */
+void init_compress_choices(void)
+{
+	struct name_num_item *nni;
+
+	for (nni = valid_compressions.list; nni->name; nni++) {
+		if (compression_error(nni->num))
+			nni->num = CSUM_gone;
+	}
+}
+
 #define CF_INC_RECURSE	 (1<<0)
 #define CF_SYMLINK_TIMES (1<<1)
 #define CF_SYMLINK_ICONV (1<<2)
@@ -189,6 +228,8 @@ void parse_compress_choice(int final_call)
 			rprintf(FERROR, "unknown compress name: %s\n", compress_choice);
 			exit_cleanup(RERR_UNSUPPORTED);
 		}
+		if (compression_error(nni->num))
+			compression_missing(nni->name, compression_error(nni->num));
 		do_compression = nni->num;
 		if (am_server)
 			validate_choice_vs_env(NSTR_COMPRESS, do_compression, -1);
@@ -196,6 +237,9 @@ void parse_compress_choice(int final_call)
 		do_compression = CPRES_ZLIB;
 	else
 		do_compression = CPRES_NONE;
+
+	if (compression_error(do_compression))
+		compression_missing("zlib", compression_error(do_compression));
 
 	if (do_compression != CPRES_NONE && final_call)
 		init_compression_level(); /* There's a chance this might turn compression off! */
@@ -544,8 +588,14 @@ static void negotiate_the_strings(int f_in, int f_out)
 	if (!checksum_choice)
 		send_negotiate_str(f_out, &valid_checksums, NSTR_CHECKSUM);
 
-	if (do_compression && !compress_choice)
+	if (do_compression && !compress_choice) {
+		init_compress_choices();
+		if (!get_nni_by_num(&valid_compressions, CPRES_ZLIB)
+		 && !get_nni_by_num(&valid_compressions, CPRES_ZSTD)
+		 && !get_nni_by_num(&valid_compressions, CPRES_LZ4))
+			compression_missing("zlib", compression_error(CPRES_ZLIB));
 		send_negotiate_str(f_out, &valid_compressions, NSTR_COMPRESS);
+	}
 
 	if (valid_checksums.saw) {
 		char tmpbuf[MAX_NSTR_STRLEN];

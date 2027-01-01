@@ -302,6 +302,7 @@ void print_rsync_version(enum logcode f)
 	print_info_flags(f);
 
 	init_checksum_choices();
+	init_compress_choices();
 
 	output_nno_list(f, "Checksum list", &valid_checksums);
 	output_nno_list(f, "Compress list", &valid_compressions);

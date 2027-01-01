@@ -28,6 +28,7 @@
 #ifdef SUPPORT_LZ4
 #include <lz4.h>
 #endif
+#include "lib/late.h"
 
 extern int do_compression;
 extern int protocol_version;

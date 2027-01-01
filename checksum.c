@@ -35,6 +35,8 @@
 # endif
 #endif
 
+#include "lib/late.h"
+
 extern int am_server;
 extern int whole_file;
 extern int checksum_seed;
@@ -166,6 +168,10 @@ static const EVP_MD *csum_evp_md(struct name_num_item *nni)
 	const EVP_MD *emd;
 	if (!(nni->flags & NNI_EVP))
 		return NULL;
+	if (late_crypto()) { /* Only the built-in code, then. */
+		nni->flags &= ~NNI_EVP;
+		return NULL;
+	}
 
 #ifdef USE_MD5_ASM
 	if (nni->num == CSUM_MD5)
@@ -174,7 +180,7 @@ static const EVP_MD *csum_evp_md(struct name_num_item *nni)
 #endif
 		emd = EVP_get_digestbyname(nni->name);
 	if (emd && !(nni->flags & NNI_EVP_OK)) { /* Make sure it works before we advertise it */
-		if (!ctx_evp && !(ctx_evp = EVP_MD_CTX_create()))
+		if (!ctx_evp && !(ctx_evp = EVP_MD_CTX_new()))
 			out_of_memory("csum_evp_md");
 		/* Some routines are marked as legacy and are not enabled in the openssl.cnf file.
 		 * If we can't init the emd, we'll fall back to our built-in code. */
@@ -325,7 +331,7 @@ void get_checksum2(char *buf, int32 len, char *sum)
 	if (xfer_sum_evp_md) {
 		static EVP_MD_CTX *evp = NULL;
 		uchar seedbuf[4];
-		if (!evp && !(evp = EVP_MD_CTX_create()))
+		if (!evp && !(evp = EVP_MD_CTX_new()))
 			out_of_memory("get_checksum2");
 		EVP_DigestInit_ex(evp, xfer_sum_evp_md, NULL);
 		if (checksum_seed) {
@@ -434,7 +440,7 @@ void file_checksum(const char *fname, const STRUCT_STAT *st_p, char *sum)
 #ifdef USE_OPENSSL
 	if (file_sum_evp_md) {
 		static EVP_MD_CTX *evp = NULL;
-		if (!evp && !(evp = EVP_MD_CTX_create()))
+		if (!evp && !(evp = EVP_MD_CTX_new()))
 			out_of_memory("file_checksum");
 
 		EVP_DigestInit_ex(evp, file_sum_evp_md, NULL);
@@ -587,7 +593,7 @@ int sum_init(struct name_num_item *nni, int seed)
 
 #ifdef USE_OPENSSL
 	if (cur_sum_evp_md) {
-		if (!ctx_evp && !(ctx_evp = EVP_MD_CTX_create()))
+		if (!ctx_evp && !(ctx_evp = EVP_MD_CTX_new()))
 			out_of_memory("file_checksum");
 		EVP_DigestInit_ex(ctx_evp, cur_sum_evp_md, NULL);
 	} else

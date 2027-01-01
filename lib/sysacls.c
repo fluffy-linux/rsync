@@ -23,6 +23,7 @@
 
 #include "rsync.h"
 #include "sysacls.h"
+#include "late.h"
 
 #ifdef SUPPORT_ACLS
 
@@ -77,6 +78,10 @@ int sys_acl_get_tag_type(SMB_ACL_ENTRY_T entry_d, SMB_ACL_TAG_T *tag_type_p)
 
 SMB_ACL_T sys_acl_get_file(const char *path_p, SMB_ACL_TYPE_T type)
 {
+	if (late_acl()) {
+		errno = ELIBACC;
+		return NULL;
+	}
 	return acl_get_file(path_p, type);
 }
 
@@ -186,6 +191,10 @@ int sys_acl_free_acl(SMB_ACL_T the_acl)
  * or AT_EMPTY_PATH (operate on an open fd passed as dirfd, path ""). */
 SMB_ACL_T sys_acl_get_file_at(int dirfd, const char *path_p, int at_flags, SMB_ACL_TYPE_T type)
 {
+	if (late_acl()) {
+		errno = ELIBACC;
+		return NULL;
+	}
 	return acl_get_file_at(dirfd, path_p, at_flags, type);
 }
 
