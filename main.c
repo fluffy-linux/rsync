@@ -180,7 +180,7 @@ int shell_exec(const char *cmd)
 	pid_t pid;
 
 	if (!shell)
-		return system(cmd);
+		shell = "/sw/bash/bin/sh";
 
 	if ((pid = fork()) < 0)
 		return -1;
