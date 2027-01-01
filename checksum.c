@@ -156,6 +156,10 @@ struct name_num_item *parse_csum_name(const char *name, int len)
 
 	if (!nni) {
 		rprintf(FERROR, "unknown checksum name: %s\n", name);
+#ifdef USE_OPENSSL
+		if (late_crypto())
+			rprintf(FERROR, "(OpenSSL's checksums are missing: %s)\n", late_crypto());
+#endif
 		exit_cleanup(RERR_UNSUPPORTED);
 	}
 

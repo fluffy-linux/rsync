@@ -1461,11 +1461,13 @@ int default_perms_for_dir(const char *dir)
 	if (dir == NULL)
 		dir = ".";
 	perms = ACCESSPERMS & ~orig_umask;
-	/* Most directories have none, and then there is no need of libacl. */
-	if (getxattr(dir, "system.posix_acl_default", NULL, 0) < 0 && errno == ENODATA)
+	/* Read the directory's default ACL.  Most have none, or can't have one: libacl isn't asked then. */
+	if (getxattr(dir, "system.posix_acl_default", NULL, 0) >= 0)
+		sacl = sys_acl_get_file(dir, SMB_ACL_TYPE_DEFAULT);
+	else if (errno == ENODATA)
 		return perms;
-	/* Read the directory's default ACL.  If it has none, this will successfully return an empty ACL. */
-	sacl = sys_acl_get_file(dir, SMB_ACL_TYPE_DEFAULT);
+	else
+		sacl = NULL;
 	if (sacl == NULL) {
 		/* Couldn't get an ACL.  Darn. */
 		switch (errno) {
