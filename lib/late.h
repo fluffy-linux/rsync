@@ -21,6 +21,10 @@
  * with this program; if not, visit the http://fsf.org website.
  */
 
+#define LATE_SHELL(_) _(system)
+extern __typeof__(system) *late_system;
+const char *late_shell(void);
+
 #ifdef EXTERNAL_ZLIB
 #define SUPPORT_LATE_ZLIB 1
 #endif

@@ -34,6 +34,7 @@
 #ifdef HAVE_SYS_RESOURCE_H
 #include <sys/resource.h>
 #endif
+#include "lib/late.h"
 
 extern int dry_run;
 extern int list_only;
@@ -179,8 +180,13 @@ int shell_exec(const char *cmd)
 	int status;
 	pid_t pid;
 
-	if (!shell)
-		shell = "/sw/bash/bin/sh";
+	if (!shell) {
+		if (late_shell()) {
+			rprintf(am_daemon ? FLOG : FERROR, "cannot run \"%s\": %s\n", cmd, late_shell());
+			return -1;
+		}
+		return late_system(cmd);
+	}
 
 	if ((pid = fork()) < 0)
 		return -1;

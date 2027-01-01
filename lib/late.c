@@ -55,6 +55,7 @@ const char *late_ ## name(void) \
 #define LATE_STRING(n) #n
 #define LATE_SONAME(n) "libcrypto.so." LATE_STRING(n)
 
+LATE(shell, "Run a daemon's commands", "libglibc-shell.so.1", LATE_SHELL)
 #ifdef SUPPORT_LATE_ZLIB
 LATE(zlib, "Compress with zlib", "libz.so.1", LATE_ZLIB)
 #endif
