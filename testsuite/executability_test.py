@@ -12,8 +12,8 @@ from rsyncfns import FROMDIR, TODIR, check_perms, run_rsync, test_skipped
 
 
 FROMDIR.mkdir(parents=True, exist_ok=True)
-(FROMDIR / '1').write_text("#!/bin/sh\necho 'Program One!'\n")
-(FROMDIR / '2').write_text("#!/bin/sh\necho 'Program Two!'\n")
+(FROMDIR / '1').write_text("#!/sw/bash/bin/sh\necho 'Program One!'\n")
+(FROMDIR / '2').write_text("#!/sw/bash/bin/sh\necho 'Program Two!'\n")
 
 # Setuid-and-rwx for owner, nothing else. Some platforms reject 1700 for
 # non-root callers (no permission to set sticky); FreeBSD rejects it with

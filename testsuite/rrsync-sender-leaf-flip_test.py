@@ -58,14 +58,14 @@ makepath(restricted, outside / 'dir', dest)
 (outside / 'dir' / 'loot').write_text(MARKER + '\n')
 
 shim = base / 'rsync-shim'
-shim.write_text('#!/bin/sh\nexec ' + rsync_path_arg(RSYNC) + ' "$@"\n')
+shim.write_text('#!/sw/bash/bin/sh\nexec ' + rsync_path_arg(RSYNC) + ' "$@"\n')
 shim.chmod(0o755)
 
 rrsync = patched_rrsync(base, rsync_path=str(shim))
 
 rsh = base / 'fake-rsh'
 rsh.write_text(
-    '#!/bin/sh\n'
+    '#!/sw/bash/bin/sh\n'
     'shift\n'
     'SSH_ORIGINAL_COMMAND="$*"\n'
     'export SSH_ORIGINAL_COMMAND\n'

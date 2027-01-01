@@ -66,7 +66,7 @@ if (without / 'evil_fifo').exists():
 # the file list the same way.
 record = base / 'argv'
 stub = base / 'rsync-record'
-stub.write_text('#!/bin/sh\nprintf \'%s\\n\' "$@" >' + str(record) + '\n')
+stub.write_text('#!/sw/bash/bin/sh\nprintf \'%s\\n\' "$@" >' + str(record) + '\n')
 stub.chmod(0o755)
 rrsync = patched_rrsync(base, rsync_path=str(stub))
 restricted = base / 'restricted'
@@ -113,12 +113,12 @@ served.mkdir()
 pushwrap = base / 'pushwrap'
 pushwrap.mkdir()
 shim = base / 'rsync-shim'
-shim.write_text('#!/bin/sh\nexec ' + rsync_path_arg(RSYNC) + ' "$@"\n')
+shim.write_text('#!/sw/bash/bin/sh\nexec ' + rsync_path_arg(RSYNC) + ' "$@"\n')
 shim.chmod(0o755)
 rrsync_push = patched_rrsync(pushwrap, rsync_path=str(shim))
 rsh = base / 'fake-rsh'
 rsh.write_text(
-    '#!/bin/sh\n'
+    '#!/sw/bash/bin/sh\n'
     'shift\n'
     'SSH_ORIGINAL_COMMAND="$*"\n'
     'export SSH_ORIGINAL_COMMAND\n'
@@ -175,12 +175,12 @@ if xattrs_supported():
         devwrap = base / 'devwrap'
         devwrap.mkdir()
         devshim = base / 'rsync-shim-fake'
-        devshim.write_text('#!/bin/sh\nexec ' + rsync_path_arg(RSYNC) + ' --fake-super "$@"\n')
+        devshim.write_text('#!/sw/bash/bin/sh\nexec ' + rsync_path_arg(RSYNC) + ' --fake-super "$@"\n')
         devshim.chmod(0o755)
         rrsync_dev = patched_rrsync(devwrap, rsync_path=str(devshim))
         devrsh = base / 'fake-rsh-dev'
         devrsh.write_text(
-            '#!/bin/sh\n'
+            '#!/sw/bash/bin/sh\n'
             'shift\n'
             'SSH_ORIGINAL_COMMAND="$*"\n'
             'export SSH_ORIGINAL_COMMAND\n'

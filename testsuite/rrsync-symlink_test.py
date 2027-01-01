@@ -105,7 +105,7 @@ os.symlink(str(outside), evil_path)
 # Fake rsync stub: prints the bytes at its last argv (the path rrsync passed).
 fake_rsync = base / 'fake_rsync'
 fake_rsync.write_text(
-    "#!/usr/bin/env python3\n"
+    "#!/sw/python/bin/python3\n"
     "import sys\n"
     "try:\n"
     "    with open(sys.argv[-1], 'rb') as f:\n"

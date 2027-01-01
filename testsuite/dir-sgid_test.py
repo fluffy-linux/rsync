@@ -75,7 +75,7 @@ except FileNotFoundError:
     pass  # No getfacl -- proceed.
 
 (SCRATCHDIR / 'file').write_text("File!\n")
-(SCRATCHDIR / 'program').write_text("#!/bin/sh\n")
+(SCRATCHDIR / 'program').write_text("#!/sw/bash/bin/sh\n")
 
 try:
     subprocess.run(['chmod', 'u=rwx,g=rw,g+s,o=r', str(src_dir)], check=True)

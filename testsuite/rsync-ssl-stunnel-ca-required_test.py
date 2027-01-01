@@ -26,7 +26,7 @@ fake_stunnel = base / 'fake_stunnel'
 # rsync-ssl feeds the generated stunnel config on fd 10 (exec ... -fd 10 ...);
 # bash, not /bin/sh, since dash cannot redirect from fd >9 -- and via env, since
 # the BSDs keep bash in /usr/local/bin, not /bin.
-fake_stunnel.write_text(f"#!/usr/bin/env bash\ncat <&10 > {config_capture} 2>/dev/null\nexit 0\n")
+fake_stunnel.write_text(f"#!/sw/bash/bin/bash\ncat <&10 > {config_capture} 2>/dev/null\nexit 0\n")
 fake_stunnel.chmod(0o755)
 
 helper = ['--HELPER', 'localhost', 'rsync', '--server', '--daemon', '.']

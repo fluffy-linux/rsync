@@ -1342,7 +1342,7 @@ max verbosity = 4
 
     ignore23 = SCRATCHDIR / 'ignore23'
     ignore23.write_text(
-        '#!/bin/sh\n'
+        '#!/sw/bash/bin/sh\n'
         'if "${@}"; then exit; fi\n'
         'ret=$?\n'
         'if test $ret = 23; then exit; fi\n'
@@ -2079,7 +2079,7 @@ def write_daemon_conf(modules, globals=None, *,
     ignore23 = SCRATCHDIR / 'ignore23'
     if not ignore23.exists():
         ignore23.write_text(
-            '#!/bin/sh\n'
+            '#!/sw/bash/bin/sh\n'
             'if "${@}"; then exit; fi\n'
             'ret=$?\n'
             'if test $ret = 23; then exit; fi\n'

@@ -84,7 +84,7 @@ if my_uid == 0:
 # -- stub name-converter that always returns empty -------------------------
 stub = SCRATCHDIR / 'stub_nameconvert'
 stub.write_text(
-    "#!/usr/bin/env python3\n"
+    "#!/sw/python/bin/python3\n"
     "# Always-empty stub: every usr/grp/uid/gid lookup answers ''.\n"
     "# The bundled support/nameconvert helper does this only when the\n"
     "# lookup fails (KeyError); the namecvt_call() bug treats the empty\n"

@@ -65,7 +65,7 @@ if REFUSAL not in log_text:
 # The manual offers this as the way to use such a value, so it has to work.
 hook = base / 'hook.sh'
 witness = base / 'saw.txt'
-hook.write_text(f'#!/bin/sh\nprintf %s "$RSYNC_MODULE_PATH" > {shlex.quote(str(witness))}\n')
+hook.write_text(f'#!/sw/bash/bin/sh\nprintf %s "$RSYNC_MODULE_PATH" > {shlex.quote(str(witness))}\n')
 hook.chmod(0o755)
 
 dest2 = base / 'dest2'

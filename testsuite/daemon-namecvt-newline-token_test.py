@@ -36,7 +36,7 @@ makepath(dest)
 cvt_log = base / 'namecvt.log'
 converter = base / 'nameconvert'
 converter.write_text(
-    "#!/usr/bin/env python3\n"
+    "#!/sw/python/bin/python3\n"
     "import sys\n"
     f"log = open({str(cvt_log)!r}, 'a', buffering=1)\n"
     "for line in sys.stdin:\n"

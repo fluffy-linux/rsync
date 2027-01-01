@@ -42,7 +42,7 @@ makepath(dest_early, dest_conv)
 
 def script(name, body):
     p = SCRATCHDIR / name
-    p.write_text('#!/bin/sh\n' + body)
+    p.write_text('#!/sw/bash/bin/sh\n' + body)
     p.chmod(0o755)
     return p
 

@@ -81,7 +81,7 @@ def testit(dirname, default_acl, file_expected, prog_expected):
 
 (SCRATCHDIR / 'dir').mkdir()
 (SCRATCHDIR / 'file').write_text("File!\n")
-(SCRATCHDIR / 'program').write_text("#!/bin/sh\n")
+(SCRATCHDIR / 'program').write_text("#!/sw/bash/bin/sh\n")
 os.chmod(SCRATCHDIR / 'dir', 0o777)
 os.chmod(SCRATCHDIR / 'file', 0o666)
 os.chmod(SCRATCHDIR / 'program', 0o777)

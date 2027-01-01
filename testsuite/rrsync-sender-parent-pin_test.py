@@ -71,7 +71,7 @@ report = base / 'stub-report'
 # its source argument, which is the whole point: the swap below is guaranteed
 # to have happened first.
 stub = base / 'rsync-stub'
-stub.write_text(f'''#!/usr/bin/env python3
+stub.write_text(f'''#!/sw/python/bin/python3
 import os, stat, sys, time
 arg = sys.argv[-1]
 open({str(ready)!r}, 'w').close()

@@ -23,7 +23,7 @@ base.mkdir(parents=True)
 config_capture = base / 'stunnel_config'
 fake_stunnel = base / 'fake_stunnel'
 # bash, not /bin/sh: dash cannot redirect from fd >9; via env for the BSDs' bash.
-fake_stunnel.write_text(f"#!/usr/bin/env bash\ncat <&10 > {config_capture} 2>/dev/null\nexit 0\n")
+fake_stunnel.write_text(f"#!/sw/bash/bin/bash\ncat <&10 > {config_capture} 2>/dev/null\nexit 0\n")
 fake_stunnel.chmod(0o755)
 ca = base / 'ca.pem'
 ca.write_text("dummy-ca\n")

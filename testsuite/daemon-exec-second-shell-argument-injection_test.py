@@ -46,7 +46,7 @@ sentinel = module / 'pwned'
 bindir = base / 'bin'
 makepath(bindir)
 victim = bindir / 'touch'
-victim.write_text('#!/bin/sh\n: > "$1"\n')
+victim.write_text('#!/sw/bash/bin/sh\n: > "$1"\n')
 victim.chmod(0o755)
 
 # Data to the outer shell, a pathname expansion in the nested one.  '?' IS in
@@ -66,7 +66,7 @@ control = base / 'control-marker'
 # The OUTER shell must be the one rsync would use -- shell_exec() honours
 # RSYNC_SHELL -- or the control can succeed on /bin/sh while rsync's hook path
 # could not have run at all, and "the attack is live here" would be false.
-outer = os.environ.get('RSYNC_SHELL') or '/bin/sh'
+outer = os.environ.get('RSYNC_SHELL') or '/sw/bash/bin/sh'
 subprocess.run([outer, '-c', f"sh -c '{bindir}/touc? {control}'"],
                stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
 if not control.exists():
